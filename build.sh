@@ -12,9 +12,10 @@ if [ ! -d build ]; then mkdir build ; fi
 
 pack() {
     type="$1"
+    build="build/$name-$type-$version.zip"
 
     cd "$type"
-    zip -FS -r "../build/$name-$type-$version.zip" .
+    zip -FS -r "../$build" .
 
     cd ..
 }
