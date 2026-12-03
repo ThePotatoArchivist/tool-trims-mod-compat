@@ -1,0 +1,10 @@
+{
+  "pack": {
+    "description": "Modded tool compat for Tool Trims Mod",
+    "min_format": [
+      84,
+      0
+    ],
+    "max_format": 999
+  }
+}

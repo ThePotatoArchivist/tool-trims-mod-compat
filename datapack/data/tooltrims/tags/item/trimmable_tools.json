@@ -1,0 +1,6 @@
+{
+    "values": [
+        {"id": "#combatify:longswords", "required": false},
+        {"id": "#combatify:knives", "required": false}
+    ]
+}

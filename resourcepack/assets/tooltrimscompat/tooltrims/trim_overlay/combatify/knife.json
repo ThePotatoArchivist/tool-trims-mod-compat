@@ -1,0 +1,22 @@
+{
+  "items": [
+    "combatify:wooden_knife",
+    "combatify:copper_knife",
+    "combatify:iron_knife",
+    "combatify:golden_knife",
+    "combatify:diamond_knife",
+    "combatify:netherite_knife"
+  ],
+  "model": {
+    "type": "tooltrims:trims",
+    "parent": "minecraft:item/handheld",
+    "texture_key": "layer0",
+    "base_path": "tooltrimscompat:trims/items/combatify/knife"
+  },
+  "fabric:load_conditions": {
+    "condition": "fabric:all_mods_loaded",
+    "values": [
+      "combatify"
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "items": [
+    "combatify:wooden_longsword",
+    "combatify:copper_longsword",
+    "combatify:iron_longsword",
+    "combatify:golden_longsword",
+    "combatify:diamond_longsword",
+    "combatify:netherite_longsword"
+  ],
+  "model": {
+    "type": "tooltrims:trims",
+    "parent": "minecraft:item/handheld",
+    "texture_key": "layer0",
+    "base_path": "tooltrimscompat:trims/items/combatify/longsword"
+  },
+  "fabric:load_conditions": {
+    "condition": "fabric:all_mods_loaded",
+    "values": [
+      "combatify"
+    ]
+  }
+}
