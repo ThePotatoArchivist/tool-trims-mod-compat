@@ -1,0 +1,21 @@
+{
+  "items": [
+    "farmersdelight:copper_knife",
+    "farmersdelight:iron_knife",
+    "farmersdelight:golden_knife",
+    "farmersdelight:diamond_knife",
+    "farmersdelight:netherite_knife"
+  ],
+  "model": {
+    "type": "tooltrims:trims",
+    "parent": "minecraft:item/handheld",
+    "texture_key": "layer0",
+    "base_path": "tooltrimscompat:trims/items/farmersdelight/knife"
+  },
+  "fabric:load_conditions": {
+    "condition": "fabric:all_mods_loaded",
+    "values": [
+      "farmersdelight"
+    ]
+  }
+}

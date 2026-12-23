@@ -1,0 +1,11 @@
+{
+    "values": [
+        {"id": "#farmersdelight:tools/knives", "required": false}
+    ],
+    "fabric:remove": [
+        "farmersdelight:flint_knife"
+    ],
+    "remove": [
+        "farmersdelight:flint_knife"
+    ]
+}
