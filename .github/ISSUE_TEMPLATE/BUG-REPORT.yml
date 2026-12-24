@@ -14,7 +14,7 @@ body:
   - type: checkboxes
     id: confirm
     attributes:
-      label: ''
+      label: 'Confirm'
       options:
         - label: I have confirmed the mod is available for 26.1+
           required: true
