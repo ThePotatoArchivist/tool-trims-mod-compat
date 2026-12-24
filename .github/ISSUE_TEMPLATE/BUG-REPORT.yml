@@ -1,6 +1,6 @@
 name: Compat Request
 description: Request compat with a mod.
-title: "[Compat Request] MOD NAME HERE"
+title: "MOD NAME HERE"
 type: feature
 body:
   - type: input
