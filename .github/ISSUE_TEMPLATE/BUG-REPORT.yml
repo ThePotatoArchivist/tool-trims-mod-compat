@@ -1,0 +1,31 @@
+name: Compat Request
+description: Request compat with a mod.
+title: "[Compat Request] MOD NAME HERE"
+type: feature
+body:
+  - type: input
+    id: mod
+    attributes:
+      label: Mod
+      description: Please provide a link to the mod.
+      placeholder: https://modrinth.com/mod/...
+    validations:
+      required: true
+  - type: checkboxes
+    id: confirm
+    attributes:
+      options:
+        - label: I have confirmed the mod is available for 26.1+
+          required: true
+  - type: textarea
+    id: items
+    attributes:
+      label: Items
+      description: Please list all items that shouuld receive trim support (you can group items together, e.g. "Knives" for all tiers of knife)
+      placeholder: |
+        - Swords
+        - Pickaxes
+        - Trident
+        ...
+    validations:
+      required: true
