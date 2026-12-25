@@ -1,7 +1,7 @@
 #!/bin/sh
 
 name="tool-trims-mod-compat"
-version="1.1.1"
+version="1.2.0"
 
 set -e
 
