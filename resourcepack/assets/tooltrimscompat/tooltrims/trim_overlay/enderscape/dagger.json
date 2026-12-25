@@ -1,0 +1,17 @@
+{
+  "items": [
+    "enderscape:dagger"
+  ],
+  "model": {
+    "type": "tooltrims:trims",
+    "parent": "minecraft:item/handheld",
+    "texture_key": "layer0",
+    "base_path": "tooltrimscompat:trims/items/enderscape/dagger"
+  },
+  "fabric:load_conditions": {
+    "condition": "fabric:all_mods_loaded",
+    "values": [
+      "enderscape"
+    ]
+  }
+}

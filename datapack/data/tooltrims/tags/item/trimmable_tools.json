@@ -4,6 +4,7 @@
         {"id": "#combatify:knives", "required": false},
         "#tooltrimscompat:farmersdelight/trimmable_knives",
         {"id": "rearm:netherite_bow", "required": false},
-        {"id": "rearm:netherite_crossbow", "required": false}
+        {"id": "rearm:netherite_crossbow", "required": false},
+        {"id": "enderscape:dagger", "required": false}
     ]
 }
