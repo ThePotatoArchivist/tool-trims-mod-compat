@@ -8,15 +8,16 @@ set -e
 if [ ! -d build ]; then mkdir build ; fi
 
 pack() {
-    type="$1"
+    dir="$1"
+    type="$2"
     build="build/$name-$type-$version.zip"
 
-    cd "$type"
+    cd "$dir"
     zip -FS -r "../$build" .
 
     cd ..
 }
 
-pack resourcepack
-pack datapack
+pack resourcepack rp
+pack datapack dp
 
